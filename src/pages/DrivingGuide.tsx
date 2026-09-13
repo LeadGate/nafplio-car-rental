@@ -35,7 +35,7 @@ const DrivingGuide = () => {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Driving in Argolis under the New 2026 Greek Traffic Code",
-    "description": "Driving in Argolis in 2026 is governed by Law 5209/2025, as amended by Law 5290/2026, and the practical effect for Nafplio car rentals is stricter",
+    "description": "Driving in Argolis in 2026 is governed by Law 5209/2025, and the practical effect for Nafplio car rentals is stricter",
     "url": "https://nafplio-car-rental.com/driving-in-nafplio",
     "datePublished": "2026-04-26",
     "dateModified": "2026-04-26",
@@ -56,7 +56,7 @@ const DrivingGuide = () => {
     <Layout>
       <SEOHead
         title="Driving in Nafplio: 2026 Greek Traffic Code Rules & Fines"
-        description="Driving in Argolis under Law 5209/2025: Nafplio, Argos and Tolo default to 30 km/h, rural roads stay at 90 km/h and motorways at 120 km/h."
+        description="Driving in Argolis under Law 5209/2025: Nafplio, Argos and Tolo default to 30 km/h, rural roads stay at 90 km/h and motorways at 130 km/h."
         canonical="https://nafplio-car-rental.com/driving-in-nafplio/"
       />
 
@@ -64,7 +64,7 @@ const DrivingGuide = () => {
 
       <HeroSection
         title="Driving in Argolis under the New 2026 Greek Traffic Code"
-        subtitle={<><p className="text-white drop-shadow-md">Driving in Argolis in 2026 is governed by Law 5209/2025, as amended by Law 5290/2026, and the practical effect for Nafplio car rentals is stricter enforcement on speed, phone use, alcohol, and document checks. For a tourist base in Nafplio, the key routes are the EO Argous–Nafpliou, the Korinthos interchange, the Isthmos toll point, and the Moreas A7 connection toward Nemea and Spathovouni.</p></>}
+        subtitle={<><p className="text-white drop-shadow-md">Driving in Argolis in 2026 is governed by Law 5209/2025, and the practical effect for Nafplio car rentals is stricter enforcement on speed, phone use, alcohol, and document checks. For a tourist base in Nafplio, the key routes are the EO Argous–Nafpliou, the Korinthos interchange, the Isthmos toll point, and the Moreas A7 connection toward Nemea and Spathovouni.</p></>}
         image="/4.webp"
         imageAlt="Car rental in Nafplio"
         ctaText="Compare Car Rental Deals"
@@ -77,10 +77,10 @@ const DrivingGuide = () => {
         icon={<Car className="w-6 h-6" />}
         title="Speed Limits, Enforcement and Local Black Spots"
       >
-          <p className="text-gray-700 mb-4 leading-relaxed">Nafplio, Argos, and Tolo now default to 30 km/h in built-up areas unless posted otherwise, while rural roads remain 90 km/h and motorways 120 km/h. Under Law 5209/2025 Article 20, the former blanket 50 km/h urban rule no longer applies, so drivers need to read signs on Asklipiou Avenue, Akti Miaouli, Bouboulinas, and Syngrou 8 rather than assume a city-wide standard.</p>
-          <DataTable headers={["Road type", "Legal maximum", "Notes"]} rows={[["Built-up areas", "30 km/h", "Applies in Nafplio, Argos, and Tolo unless a sign raises the limit"], ["Rural roads", "90 km/h", "Typical on local Argolis connectors outside towns"], ["Motorways", "120 km/h", "Applies on Moreas A7 and Olympia Odos segments"]]} />
+          <p className="text-gray-700 mb-4 leading-relaxed">Nafplio, Argos, and Tolo now default to 30 km/h in built-up areas unless posted otherwise (50 km/h applies only on urban roads with at least two marked lanes per direction or a central divider), while rural roads remain 90 km/h and motorways 130 km/h. Under Law 5209/2025 Article 24, the former blanket 50 km/h urban rule no longer applies, so drivers need to read signs on Asklipiou Avenue, Akti Miaouli, Bouboulinas, and Syngrou 8 rather than assume a city-wide standard.</p>
+          <DataTable headers={["Road type", "Legal maximum", "Notes"]} rows={[["Built-up areas", "30 km/h", "Applies in Nafplio, Argos, and Tolo unless a sign raises the limit"], ["Rural roads", "90 km/h", "Typical on local Argolis connectors outside towns"], ["Motorways", "130 km/h", "Applies on Moreas A7 and Olympia Odos segments"]]} />
           <p className="text-gray-700 mb-4 leading-relaxed">The most relevant enforcement data for the Peloponnese comes from the Hellenic Police, which reported 2,900 dangerous traffic violations in one month in September 2025, including 1,656 excessive-speed cases, and this matters on the Nafplio–Mycenae side roads near Tiryns, Karathona, and the EO Argous–Nafpliou corridor. For route planning, a visitor driving from Athens usually meets Elefsina on Olympia Odos, then Isthmos, and for the Moreas route to Nemea the Spathovouni toll can raise the total range from €4.60 to €7.55 instead of the incorrect €10.10 figure sometimes repeated online.</p>
-          <DataTable headers={["Fine band", "Penalty", "Extra sanction"]} rows={[["Up to 20 km/h over", "\u20ac150", "None"], ["20\u201330 km/h over", "\u20ac150", "20-day license suspension"], ["30\u201350 km/h over", "\u20ac350", "30-day suspension and 30-day plate seizure"], ["Over 200 km/h or street racing", "\u20ac2,000", "1-year suspension"]]} />
+          <DataTable headers={["Fine band", "Penalty", "Extra sanction"]} rows={[["Up to 20 km/h over", "\u20ac150", "None"], ["20\u201330 km/h over", "\u20ac150", "20-day license suspension"], ["30\u201350 km/h over", "\u20ac350", "30-day suspension and 30-day plate seizure"], ["More than 50 km/h over", "\u20ac700", "60-day on-the-spot license withdrawal"], ["Over 200 km/h or street racing", "\u20ac2,000", "1-year suspension"]]} />
           <InfoBox><p>💡 <strong>Tip:</strong> If you are driving from Nafplio toward Mycenae or Epidaurus, the Asklipiou Avenue curve near the former KEHM wall is a known accident point, so reduce to 30 km/h before the bend and do not rely on previous signage.</p></InfoBox>
           <WarningBox><p>⚠️ <strong>Warning:</strong> Karathona Beach’s Blue Flag status was withdrawn in July 2025, so do not use older beach guides as a safety or water-quality proxy for 2026 driving and parking decisions.</p></WarningBox>
       </Section>
@@ -91,7 +91,7 @@ const DrivingGuide = () => {
         alt
       >
           <WarningBox><p>Law 5209/2025 Article 17 treats phone use, seatbelt neglect, and child restraint failures as high-penalty offenses, and the fine is assessed to the driver rather than the passenger in most rental-car cases. A first phone offense can cost €350, while repeat behavior can escalate to €1,000 and longer suspensions, and the Hellenic Police use roadside checks around Nafplio, Argos, and the KTEL Argolidas bus corridors to enforce it.</p></WarningBox>
-          <DataTable headers={["Offense", "Fine", "License or plate sanction"]} rows={[["Mobile phone in hand", "\u20ac350", "30-day license suspension and 30-day plate seizure"], ["Repeat phone offense within 5 years", "\u20ac1,000", "180-day suspension"], ["Phone-caused injury accident", "\u20ac4,000", "8-year suspension"], ["No seatbelt", "\u20ac350", "30-day license suspension"], ["Child restraint failure", "\u20ac350", "30-day license suspension and 30-day plate seizure"]]} />
+          <DataTable headers={["Offense", "Fine", "License or plate sanction"]} rows={[["Mobile phone in hand", "\u20ac350", "30-day license suspension and 30-day plate seizure"], ["Repeat phone offense within 5 years", "\u20ac1,000", "180-day suspension"], ["Phone-caused injury accident", "\u20ac4,000", "8-year suspension"], ["No seatbelt", "\u20ac350", "30-day license and plate suspension"], ["Child restraint failure", "\u20ac350", "30-day license suspension and 30-day plate seizure"]]} />
           <p className="text-gray-700 mb-4 leading-relaxed">The legal obligation is clear under Article 17 for mobile phone use and the related child-seat provisions in Law 5209/2025, and the practical risk is higher because rental agencies can charge both the fine and a processing fee after a plate or license notice is sent to the owner. Under Greek police enforcement practice, a driver can also face point accumulation under the national points system, so repeated violations matter even when the rental itself is otherwise intact.</p>
           <WarningBox><p>⚠️ <strong>Warning:</strong> If the Hellenic Police record a plate-seizure offense, some agencies will preauthorise the full deductible or excess on the renter’s card immediately, so check the contract terms before leaving the depot.</p></WarningBox>
       </Section>
@@ -103,7 +103,7 @@ const DrivingGuide = () => {
         title="BAC Limit, Insurance Terms and the CDW Trap"
       >
           <p className="text-gray-700 mb-4 leading-relaxed">Greece’s standard BAC limit remains 0.50 g/L, while novice and professional drivers are limited to 0.20 g/L, and Article 46 is the controlling provision for alcohol-related sanctions. For a tourist rental in Nafplio, the practical issue is not only the state fine but also the insurance consequence, because a positive reading can put your CDW, SCDW, FDW, WUG, or zero excess package at risk if the contract excludes intoxication.</p>
-          <DataTable headers={["BAC (blood)", "Fine", "Suspension", "Criminal status"]} rows={[["0.50\u20130.80 g/L", "\u20ac350", "30 days", "No"], ["0.80\u20131.10 g/L", "\u20ac700", "90 days", "Yes"], ["1.10+ g/L", "About \u20ac1,200", "180 days", "Yes"]]} />
+          <DataTable headers={["BAC (blood)", "Fine", "Suspension", "Criminal status"]} rows={[["0.50\u20130.80 g/L", "\u20ac350", "30 days", "No"], ["0.80\u20131.10 g/L", "\u20ac700", "90 days", "No"], ["1.10+ g/L", "About \u20ac1,200", "180 days", "Yes"]]} />
           <p className="text-gray-700 mb-4 leading-relaxed">Article 46 works alongside the statutory-third-party-liability framework and the insurance rules recognized under the Bank of Greece Act 195/3, which means a renter may still face recovery claims even when the agency advertises full coverage. The safest interpretation is that a drink-driving incident can trigger both the state penalty and the contractual excess/deductible, especially if the rental file contains a preauthorisation for fuel, damage, or traffic fines.</p>
           <p className="text-gray-700 mb-4 leading-relaxed">For local trip planning, a wine day in Nemea is easier if you book a KTEL Argolidas return or designate a non-drinking driver before leaving Nafplio, and the same advice applies whether you are heading to Porto Heli, Tolo, or Epidaurus. See also our <strong>Mycenae &amp; Epidaurus by car — sober-driver routing</strong>.</p>
           <InfoBox><p>💡 <strong>Tip:</strong> If a broker such as Euro Rent a Car, since 1986, offers a published rate like a Ford Fiesta from €18/day, treat it as a broker quote rather than a guaranteed local-agency tariff and confirm whether the excess is capped or zeroed.</p></InfoBox>
@@ -167,7 +167,7 @@ const DrivingGuide = () => {
           <p className="text-gray-700 mb-4 leading-relaxed"><strong>Do tourists need an International Driving Permit in Greece?</strong></p>
           <p className="text-gray-700 mb-4 leading-relaxed">Tourists from the US, UK, Canada, Australia, and Gibraltar do not need an IDP, while many other non-EU visitors do. The practical rule is that the original national license must always be valid, and the Hellenic Police can request it during roadside checks. The caveat is that a rental agency may still impose a stricter contractual requirement than the police rule.</p>
           <p className="text-gray-700 mb-4 leading-relaxed"><strong>What is the speed limit inside Nafplio?</strong></p>
-          <p className="text-gray-700 mb-4 leading-relaxed">The default built-up-area limit is 30 km/h, and Article 20 replaced the older 50 km/h rule. A posted sign can raise the limit locally, but the exception is always the sign, not the assumption.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">The default built-up-area limit is 30 km/h, and Article 24 replaced the older 50 km/h rule. A posted sign can raise the limit locally, but the exception is always the sign, not the assumption.</p>
           <p className="text-gray-700 mb-4 leading-relaxed"><strong>How much can Athens-to-Nafplio tolls cost?</strong></p>
           <p className="text-gray-700 mb-4 leading-relaxed">The corrected range is about €4.60 to €7.55 depending on whether you take the lower Elefsina–Isthmos route or add Spathovouni on the Moreas/Nemea route. This is based on toll points on Olympia Odos, Attiki Odos, and Moreas A7, and it excludes fuel and any rental agency fees. The caveat is that route choice changes the total immediately, so check your navigation before departure — full plaza-by-plaza detail in our <a href="/nafplio-airport-car-rental/" className="text-primary underline hover:text-accent">Athens airport to Nafplio drive guide</a>.</p>
           <p className="text-gray-700 mb-4 leading-relaxed"><strong>Where can I read the most-asked Nafplio rental questions?</strong></p>
