@@ -341,7 +341,7 @@ Law 5209/2025 Article 17 treats phone use, seatbelt neglect, and child restraint
 | --- | --- | --- |
 | Mobile phone in hand | €350 | 30-day license suspension and 30-day plate seizure |
 | Repeat phone offense within 5 years | €1,000 | 180-day suspension |
-| Phone-caused injury accident | €4,000 | 8-year suspension |
+| Phone offence with an accident, 3rd time in 5 years | €4,000 | 8-year suspension |
 | No seatbelt | €350 | 30-day license and plate suspension |
 | Child restraint failure | €350 | 30-day license suspension and 30-day plate seizure |
 
@@ -367,11 +367,11 @@ For local trip planning, a wine day in Nemea is easier if you book a KTEL Argoli
 
 ## Stops, Red Lights, Roundabouts and Right of Way
 
-Stop-sign violations and red-light violations are serious offenses under the current traffic code, and the main issue for Nafplio visitors is that the fines apply quickly when a police stop or camera records the plate. In practical terms, a STOP violation is €700 plus suspension, and a red-light violation is €700 plus a longer on-the-spot sanction.
+Stop-sign violations and red-light violations are serious offenses under the current traffic code, and the main issue for Nafplio visitors is that the fines apply quickly when a police stop or camera records the plate. In practical terms, a STOP violation is €350 plus a 30-day licence and registration withdrawal (€700 and 60 days if it causes a crash), and a red-light violation is €700 plus a 60-day on-the-spot withdrawal.
 
 | Offense | Fine | Suspension |
 | --- | --- | --- |
-| STOP sign violation | €700 | 30 days |
+| STOP sign violation | €350 | 30 days (licence and registration) |
 | Red light violation | €700 | 60 days |
 
 On right of way, the usual European rule applies at unsigned intersections: the vehicle from the right has priority, while roundabouts generally favor traffic already circulating unless markings say otherwise. That matters near the Korinthos interchange, the Isthmos approach roads, and local junctions heading toward Mycenae, Tiryns, and the Argolic Gulf coast.
