@@ -112,7 +112,7 @@ const AboutPage = () => {
         alt
       >
           <p className="text-gray-700 mb-4 leading-relaxed">This site uses affiliate links — a completed booking through a partner may generate a commission at no extra cost to you. The commission supports research and does not change ranking order, while direct contact details for local agencies remain informational rather than affiliate-based.</p>
-          <p className="text-gray-700 mb-4 leading-relaxed">Our affiliate partners are Localrent, Auto Europe, Sunny Cars, and Booking. The site also references local operators including Staikos Rent a Car (owner Christos Bouchoutsos, since 1977), Bounos Car Rental, Makris Car Rental (since 1986), Alma Car Rental, Base Rent a Car, Euro Rent a Car (since 1986), Imperial Car Rental, Hermes Travel, Stamou Car Rental, Aspida Car Rental, G.A. Car Rental (owner Mr Gavriil), and Ride &amp; Drive.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">Our affiliate partner is Localrent. The site also references local operators including Staikos Rent a Car (owner Christos Bouchoutsos, since 1977), Bounos Car Rental, Makris Car Rental (since 1986), Alma Car Rental, Base Rent a Car, Euro Rent a Car (since 1986), Imperial Car Rental, Hermes Travel, Stamou Car Rental, Aspida Car Rental, G.A. Car Rental (owner Mr Gavriil), and Ride &amp; Drive.</p>
           <WarningBox><p>⚠️ <strong>Warning:</strong> Broker prices are published offers, not guaranteed local-agency rates — availability can change before pickup. An "Imperial" €18/day Ford Fiesta quote should be read as an unverified broker rate unless the desk confirms the same car, insurance package, and pickup date in writing.</p></WarningBox>
       </Section>
 
