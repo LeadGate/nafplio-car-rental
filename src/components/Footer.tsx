@@ -69,7 +69,7 @@ const Footer = () => (
         <p className="m-0 opacity-70">
           Affiliate disclosure: This site contains affiliate links. When you book through our links, we may earn a small commission at no extra cost to you.
         </p>
-        <p className="mt-2 opacity-50 text-xs">Last updated: May 2026</p>
+        <p className="mt-2 opacity-50 text-xs">Last updated: November 2026</p>
         <p className="mt-3 m-0">
           &copy; {new Date().getFullYear()} nafplio-car-rental.com &middot; All rights reserved
         </p>
