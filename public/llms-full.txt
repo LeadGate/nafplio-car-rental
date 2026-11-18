@@ -27,7 +27,7 @@ Insurance terms matter because quotes are often incomplete. In Greece, CDW usual
 
 ## Where to Pick Up — Athens Airport, Nafplio Waterfront, or Cruise Pier?
 
-A Nafplio pickup can be faster and cheaper than an Athens one, but the right choice depends on tolls, transfer time, and your arrival point. Athens Airport to Nafplio is about 169 km and roughly 2 hours 5 minutes by car via Olympia Odos, Moreas A7, the Korinthos interchange, and the EO Argous–Nafpliou approach, with a toll range of €4.60–€7.55 depending on whether you add Spathovouni for a Nemea detour. The fuel cost at a €2.062/L benchmark puts the total one-way drive near €36–€40.
+A Nafplio pickup can be faster and cheaper than an Athens one, but the right choice depends on tolls, transfer time, and your arrival point. Athens Airport to Nafplio is about 169 km and roughly 2 hours 5 minutes by car via Olympia Odos, Moreas A7, the Korinthos interchange, and the EO Argous–Nafpliou approach, with a toll range of €4.60–€7.55 on Olympia Odos and Moreas depending on whether you add Spathovouni for a Nemea detour, plus a flat €2.55 Attiki Odos toll (cash rate, passenger car) if you start from the airport. The national average for unleaded 95 was €1.969/L on 16 November 2026 (Greek fuel price bulletin), so at 7.5 L/100 km the fuel for the one-way drive is about €25.
 
 | Route element | Value |
 | --- | ---: |
@@ -83,7 +83,7 @@ Nafplio is a practical base for a 48-hour Peloponnese itinerary because the main
 | Mycenae | 21 km / 29 min | €20 | Main site, museum, Treasury of Atreus |
 | Epidaurus | 26 km / 31 min | €20 | Theatre, sanctuary, museum |
 | Tiryns | 4 km / 10 min | €10 | Cyclopean walls, small parking area |
-| Karathona Beach | 5 km / 10 min | Free access | Blue Flag withdrawn July 2025 |
+| Karathona Beach | 5 km / 10 min | Free access | Not on the 2026 Blue Flag list |
 | Nemea | 50 km / 50 min | Varies | Wine region via Moreas A7 |
 | Tolo | 10 km / 15 min | Beach access | Family beach village |
 | Porto Heli | 76 km / 90 min | Varies | Ferry access toward Spetses |
@@ -94,7 +94,7 @@ Nafplio is a practical base for a 48-hour Peloponnese itinerary because the main
 
 **Tiryns:** Tiryns sits only 4 km from Nafplio, the ticket is €10, and the parking lot is directly off the Argos–Nafplio road; the short drive makes it the easiest archaeological stop for a same-morning visit.
 
-**Karathona Beach:** Karathona Beach is no longer a Blue Flag beach, because the Hellenic Society for the Protection of Nature withdrew the award in July 2025; water quality can still be good, but the certification is not current for 2026.
+**Karathona Beach:** Karathona Beach is not on the official 2026 Blue Flag list of the Hellenic Society for the Protection of Nature (the Nafplio municipality entries are Kondyli and Plaka); water quality can still be good, but the certification is not current for 2026.
 
 **Nemea Wine Region:** Nemea is reached in about 50 minutes through the A7 Moreas corridor, and drivers should pay attention at the Nemea exit and Spathovouni-related routing if they are combining wine tasting with motorway travel.
 
