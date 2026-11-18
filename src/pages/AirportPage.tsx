@@ -40,7 +40,7 @@ const AirportPage = () => {
     "description": "Athens Airport to Nafplio is a 169 km transfer that typically takes about 2 hours and 5 minutes by car, with one-way tolls of €4.60 to €7.55 for a",
     "url": "https://nafplio-car-rental.com/nafplio-airport-car-rental",
     "datePublished": "2026-04-26",
-    "dateModified": "2026-04-26",
+    "dateModified": "2026-11-18",
     "publisher": {
       "@type": "Organization",
       "name": "Nafplio Car Rental",
@@ -92,7 +92,7 @@ const AirportPage = () => {
           <p className="text-gray-700 mb-4 leading-relaxed"><strong>Athens to Nafplio tolls for a standard car</strong></p>
           <DataTable headers={["Toll plaza", "Route", "Passenger car toll", "Notes"]} rows={[["Elefsina", "Olympia Odos", "\u20ac2.50", "Main westbound toll after Attiki Odos."], ["Isthmos", "Olympia Odos", "\u20ac2.10", "Passed after the Corinth Canal area."], ["Spathovouni", "Moreas A7", "\u20ac2.95", "Applies only if you continue via Nemea."], ["Total via national-road exit", "Olympia Odos + exit at Korinthos interchange", "\u20ac4.60", "Lower-cost choice."], ["Total via Moreas A7", "Olympia Odos + Moreas A7", "\u20ac7.55", "Faster motorway choice."]]} />
           <WarningBox><p>⚠️ <strong>Warning:</strong> Toll pricing should be checked against the official operator before departure, because motorway tariffs can change and preauthorisation on some rental cards may temporarily hold extra funds even when the final toll spend is low.</p></WarningBox>
-          <CompanyCard><p><strong>Fuel and distance benchmark:</strong> Athens Airport to Nafplio is about 169 km, and at 7.5 L/100 km with Greek Euro 95 at roughly €2.062 per litre, the fuel spend is about €26 for the one-way drive. That makes the total road cost roughly €30 to €34 before the rental-day charge, according to an April 2026 fuel snapshot and the published motorway tariff tables.</p></CompanyCard>
+          <CompanyCard><p><strong>Fuel and distance benchmark:</strong> Athens Airport to Nafplio is about 169 km, and at 7.5 L/100 km with Greek Euro 95 at the 16 November 2026 national average of €1.969 per litre, the fuel spend is about €25 for the one-way drive. That makes the total road cost roughly €30 to €33 before the rental-day charge, according to the 16 November 2026 fuel bulletin and the published motorway tariff tables.</p></CompanyCard>
           <CompanyCard><p><strong>Traffic and safety note:</strong> The final motorway exit toward Nafplio can carry a higher accident risk near the Nemea approach, so drivers should reduce speed well before the ramp and avoid last-second lane changes.</p></CompanyCard>
       </Section>
 

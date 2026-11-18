@@ -38,7 +38,7 @@ const DrivingGuide = () => {
     "description": "Driving in Argolis in 2026 is governed by Law 5209/2025, and the practical effect for Nafplio car rentals is stricter",
     "url": "https://nafplio-car-rental.com/driving-in-nafplio",
     "datePublished": "2026-04-26",
-    "dateModified": "2026-04-26",
+    "dateModified": "2026-11-18",
     "publisher": {
       "@type": "Organization",
       "name": "Nafplio Car Rental",
@@ -82,7 +82,7 @@ const DrivingGuide = () => {
           <p className="text-gray-700 mb-4 leading-relaxed">The most relevant enforcement data for the Peloponnese comes from the Hellenic Police, which reported 2,900 dangerous traffic violations in one month in September 2025, including 1,656 excessive-speed cases, and this matters on the Nafplio–Mycenae side roads near Tiryns, Karathona, and the EO Argous–Nafpliou corridor. For route planning, a visitor driving from Athens usually meets Elefsina on Olympia Odos, then Isthmos, and for the Moreas route to Nemea the Spathovouni toll can raise the total range from €4.60 to €7.55 instead of the incorrect €10.10 figure sometimes repeated online.</p>
           <DataTable headers={["Fine band", "Penalty", "Extra sanction"]} rows={[["Up to 20 km/h over", "\u20ac150", "None"], ["20\u201330 km/h over", "\u20ac150", "20-day license suspension"], ["30\u201350 km/h over", "\u20ac350", "30-day suspension and 30-day plate seizure"], ["More than 50 km/h over", "\u20ac700", "60-day on-the-spot license withdrawal"], ["Over 200 km/h or street racing", "\u20ac2,000", "1-year suspension"]]} />
           <InfoBox><p>💡 <strong>Tip:</strong> If you are driving from Nafplio toward Mycenae or Epidaurus, the Asklipiou Avenue curve near the former KEHM wall is a known accident point, so reduce to 30 km/h before the bend and do not rely on previous signage.</p></InfoBox>
-          <WarningBox><p>⚠️ <strong>Warning:</strong> Karathona Beach’s Blue Flag status was withdrawn in July 2025, so do not use older beach guides as a safety or water-quality proxy for 2026 driving and parking decisions.</p></WarningBox>
+          <WarningBox><p>⚠️ <strong>Warning:</strong> Karathona Beach is not on the official 2026 Blue Flag list, so do not use older beach guides as a safety or water-quality proxy for 2026 driving and parking decisions.</p></WarningBox>
       </Section>
 
       <Section

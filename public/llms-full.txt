@@ -168,7 +168,7 @@ Driving from Athens International Airport to Nafplio is the most flexible choice
 
 > ⚠️ **Warning:** Toll pricing should be checked against the official operator before departure, because motorway tariffs can change and preauthorisation on some rental cards may temporarily hold extra funds even when the final toll spend is low.
 
-**Fuel and distance benchmark:** Athens Airport to Nafplio is about 169 km, and at 7.5 L/100 km with Greek Euro 95 at roughly €2.062 per litre, the fuel spend is about €26 for the one-way drive. That makes the total road cost roughly €30 to €34 before the rental-day charge, according to an April 2026 fuel snapshot and the published motorway tariff tables.
+**Fuel and distance benchmark:** Athens Airport to Nafplio is about 169 km, and at 7.5 L/100 km with Greek Euro 95 at the 16 November 2026 national average of €1.969 per litre, the fuel spend is about €25 for the one-way drive. That makes the total road cost roughly €30 to €33 before the rental-day charge, according to the 16 November 2026 fuel bulletin and the published motorway tariff tables.
 
 **Traffic and safety note:** The final motorway exit toward Nafplio can carry a higher accident risk near the Nemea approach, so drivers should reduce speed well before the ramp and avoid last-second lane changes.
 
@@ -331,7 +331,7 @@ The most relevant enforcement data for the Peloponnese comes from the Hellenic P
 
 > 💡 **Tip:** If you are driving from Nafplio toward Mycenae or Epidaurus, the Asklipiou Avenue curve near the former KEHM wall is a known accident point, so reduce to 30 km/h before the bend and do not rely on previous signage.
 
-> ⚠️ **Warning:** Karathona Beach’s Blue Flag status was withdrawn in July 2025, so do not use older beach guides as a safety or water-quality proxy for 2026 driving and parking decisions.
+> ⚠️ **Warning:** Karathona Beach is not on the official 2026 Blue Flag list, so do not use older beach guides as a safety or water-quality proxy for 2026 driving and parking decisions.
 
 ## Phones, Seatbelts and Child Seats Under Article 17
 
@@ -480,7 +480,7 @@ Palamidi Fortress offers a free lot for fortress visitors, while the Arvanitia e
 
 > 💡 **Tip:** If the port lot is full, drive to Karathona Beach and park there only if your schedule allows a 5 km return walk or a short local transfer back into town.
 
-Karathona Beach is relevant for planning because the Hellenic Society for the Protection of Nature withdrew its Blue Flag recognition in July 2025, so visitors should treat it as a parking overflow and leisure stop rather than a prestige award site. That date matters when you compare older blog posts with current conditions, especially in summer 2025.
+Karathona Beach is relevant for planning because Karathona carries no current Blue Flag, so visitors should treat it as a parking overflow and leisure stop rather than a prestige award site. That date matters when you compare older blog posts with current conditions, especially in summer 2025.
 
 ## Day trips from Nafplio: parking at Mycenae, Epidaurus, and Tiryns
 
@@ -593,7 +593,7 @@ A two-day split is the most comfortable way to see the UNESCO sites from Nafplio
 
 **Day 2, Morning — Epidaurus:** Drive 26 km east from Nafplio to the Sanctuary of Asklepios at Epidaurus via Asklipiou Avenue, then park in the large free parking area outside the site. Epidaurus visitors should budget 2–3 hours for the theatre, the Asklepieion, and the museum, and the Hellenic Ministry of Culture’s official hours make an early arrival especially useful in summer.
 
-**Day 2, Afternoon — Beach or lunch:** A return detour to Tolo or Karathona Beach works well if you want a short swim, and Karathona Beach’s Blue Flag was withdrawn in July 2025 so it should be treated as a local swim stop rather than a current award beach. For a seaside meal, Ancient Epidaurus and Porto Heli both have waterfront tavernas, while the Hellenic Society for the Protection of Nature lists current beach-quality notes for planning.
+**Day 2, Afternoon — Beach or lunch:** A return detour to Tolo or Karathona Beach works well if you want a short swim, and Karathona Beach is not on the official 2026 Blue Flag list so it should be treated as a local swim stop rather than a current award beach. For a seaside meal, Ancient Epidaurus and Porto Heli both have waterfront tavernas, while the Hellenic Society for the Protection of Nature lists current beach-quality notes for planning.
 
 > ⚠️ **Warning:** The combined-day version is not practical in winter because Tiryns closes at 15:30 and the other sites also shift to shorter daylight-friendly visits, so a cruise stop or late arrival should focus on one main site only. The KTEL Argolidas timetable, Hellenic Police traffic patterns, and the Ministry of Culture’s closing hours all point to Mycenae as the safest single-site choice for a short window.
 
@@ -630,7 +630,7 @@ The table below gives the most useful drive distances from Nafplio for planning 
 | Tiryns | 4 km | 10 min | UNESCO site; small free car park |
 | Argos | 12 km | 15 min | Ancient theatre and agora |
 | Tolo | 10 km | 15 min | Family beach village in Argolic Gulf |
-| Karathona Beach | 5 km | 10 min | Local swim stop; Blue Flag withdrawn July 2025 |
+| Karathona Beach | 5 km | 10 min | Local swim stop; Not on the 2026 Blue Flag list |
 | Nemea | 50 km | 50 min | Wine-route detour and ancient stadium |
 | Porto Heli | 76 km | 1h 30m | Gateway for Spetses ferry connections |
 | Athens (ATH airport) | 169 km | 2h 05m | Return or pickup route |

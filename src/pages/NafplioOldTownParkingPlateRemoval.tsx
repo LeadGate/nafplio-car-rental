@@ -39,7 +39,7 @@ const NafplioOldTownParkingPlateRemoval = () => {
     "description": "Park in the free Akti Miaouli port lot — never inside Nafplio Old Town. Resident-only sticker zone, plate removal documented October 2024 turns a one-day rental into a 10-day rental.",
     "url": "https://nafplio-car-rental.com/nafplio-old-town-parking",
     "datePublished": "2026-04-26",
-    "dateModified": "2026-11-11",
+    "dateModified": "2026-11-18",
     "publisher": {
       "@type": "Organization",
       "name": "Nafplio Car Rental",
@@ -116,7 +116,7 @@ const NafplioOldTownParkingPlateRemoval = () => {
       >
           <p className="text-gray-700 mb-4 leading-relaxed">Palamidi Fortress offers a free lot for fortress visitors, while the Arvanitia edge area and the Acronafplia side can work for short visits when you arrive early. Karathona Beach can also act as overflow parking, but the beach is not a substitute for central parking if you need to stay close to the port.</p>
           <InfoBox><p>💡 <strong>Tip:</strong> If the port lot is full, drive to Karathona Beach and park there only if your schedule allows a 5 km return walk or a short local transfer back into town.</p></InfoBox>
-          <p className="text-gray-700 mb-4 leading-relaxed">Karathona Beach is relevant for planning because the Hellenic Society for the Protection of Nature withdrew its Blue Flag recognition in July 2025, so visitors should treat it as a parking overflow and leisure stop rather than a prestige award site. Karathona is also absent from the 2026 Blue Flag list, where the Nafplio municipality is credited with Kondyli and Plaka only. That date matters when you compare older blog posts with current conditions, especially in summer 2025.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">Karathona Beach is relevant for planning because Karathona carries no current Blue Flag, so visitors should treat it as a parking overflow and leisure stop rather than a prestige award site. Karathona is also absent from the 2026 Blue Flag list, where the Nafplio municipality is credited with Kondyli and Plaka only. That date matters when you compare older blog posts with current conditions, especially in summer 2025.</p>
       </Section>
 
       <ImageDivider image="/3.webp" alt="Nafplio car rental" />

@@ -39,7 +39,7 @@ const DayTrips = () => {
     "description": "Nafplio in Argolis, Peloponnese places Mycenae, Epidaurus, and Tiryns within easy reach for a one- or two-day UNESCO road trip. Mycenae is 21 km from",
     "url": "https://nafplio-car-rental.com/day-trips-from-nafplio",
     "datePublished": "2026-04-26",
-    "dateModified": "2026-04-26",
+    "dateModified": "2026-11-18",
     "publisher": {
       "@type": "Organization",
       "name": "Nafplio Car Rental",
@@ -101,7 +101,7 @@ const DayTrips = () => {
           <CompanyCard><p><strong>Day 1, Afternoon — Tiryns:</strong> Drive 17 km south from Mycenae to Tiryns, where the archaeological site sits just off the Argos–Nafplio road and the free car park is smaller and unpaved. Tiryns visitors typically need about 1 hour for the cyclopean walls and acropolis, and the site’s shorter 15:30 winter closing time makes it the easiest UNESCO stop to combine with Mycenae on the same day.</p></CompanyCard>
           <CompanyCard><p><strong>Day 1, Evening — Nafplio return:</strong> Return to Nafplio in about 10 minutes from Tiryns and use the port-side parking around Akti Miaouli if you want an easy walk into the old town. For a vehicle close to the waterfront, compare local options such as <a href="/nafplio-car-rental-faq/" className="text-primary underline hover:text-accent">Staikos Rent a Car of Christos Bouchoutsos</a> and <a href="/nafplio-car-rental-faq/" className="text-primary underline hover:text-accent">Bounos Car Rental</a>, then decide whether a deposit preauthorisation and excess/deductible reduction are included in the quote.</p></CompanyCard>
           <CompanyCard><p><strong>Day 2, Morning — Epidaurus:</strong> Drive 26 km east from Nafplio to the Sanctuary of Asklepios at Epidaurus via Asklipiou Avenue, then park in the large free parking area outside the site. Epidaurus visitors should budget 2–3 hours for the theatre, the Asklepieion, and the museum, and the Hellenic Ministry of Culture’s official hours make an early arrival especially useful in summer.</p></CompanyCard>
-          <CompanyCard><p><strong>Day 2, Afternoon — Beach or lunch:</strong> A return detour to Tolo or Karathona Beach works well if you want a short swim, and Karathona Beach’s Blue Flag was withdrawn in July 2025 so it should be treated as a local swim stop rather than a current award beach. For a seaside meal, Ancient Epidaurus and Porto Heli both have waterfront tavernas, while the Hellenic Society for the Protection of Nature lists current beach-quality notes for planning.</p></CompanyCard>
+          <CompanyCard><p><strong>Day 2, Afternoon — Beach or lunch:</strong> A return detour to Tolo or Karathona Beach works well if you want a short swim, and Karathona Beach is not on the official 2026 Blue Flag list so it should be treated as a local swim stop rather than a current award beach. For a seaside meal, Ancient Epidaurus and Porto Heli both have waterfront tavernas, while the Hellenic Society for the Protection of Nature lists current beach-quality notes for planning.</p></CompanyCard>
           <WarningBox><p>⚠️ <strong>Warning:</strong> The combined-day version is not practical in winter because Tiryns closes at 15:30 and the other sites also shift to shorter daylight-friendly visits, so a cruise stop or late arrival should focus on one main site only. The KTEL Argolidas timetable, Hellenic Police traffic patterns, and the Ministry of Culture’s closing hours all point to Mycenae as the safest single-site choice for a short window.</p></WarningBox>
       </Section>
 
@@ -142,7 +142,7 @@ const DayTrips = () => {
               ["Tiryns", "4 km", "10 min", "UNESCO site; small free car park"],
               ["Argos", "12 km", "15 min", "Ancient theatre and agora"],
               ["Tolo", "10 km", "15 min", "Family beach village in Argolic Gulf"],
-              ["Karathona Beach", "5 km", "10 min", "Local swim stop; Blue Flag withdrawn July 2025"],
+              ["Karathona Beach", "5 km", "10 min", "Local swim stop; Not on the 2026 Blue Flag list"],
               ["Nemea", "50 km", "50 min", "Wine-route detour and ancient stadium"],
               ["Porto Heli", "76 km", "1h 30m", "Gateway for Spetses ferry connections"],
               ["Athens (ATH airport)", "169 km", "2h 05m", "Return or pickup route"],
