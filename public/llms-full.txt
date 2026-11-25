@@ -160,15 +160,16 @@ Driving from Athens International Airport to Nafplio is the most flexible choice
 
 | Toll plaza | Route | Passenger car toll | Notes |
 | --- | --- | ---: | --- |
+| Attiki Odos (airport start) | Attiki Odos | €2.55 | Flat toll paid once on entry (cash rate, passenger car); not included in the two totals below. |
 | Elefsina | Olympia Odos | €2.50 | Main westbound toll after Attiki Odos. |
 | Isthmos | Olympia Odos | €2.10 | Passed after the Corinth Canal area. |
 | Spathovouni | Moreas A7 | €2.95 | Applies only if you continue via Nemea. |
-| Total via national-road exit | Olympia Odos + exit at Korinthos interchange | €4.60 | Lower-cost choice. |
-| Total via Moreas A7 | Olympia Odos + Moreas A7 | €7.55 | Faster motorway choice. |
+| Olympia Odos + Moreas subtotal, national-road exit | Olympia Odos + exit at Korinthos interchange | €4.60 | Lower-cost choice. |
+| Olympia Odos + Moreas subtotal, via Moreas A7 | Olympia Odos + Moreas A7 | €7.55 | Faster motorway choice. |
 
 > ⚠️ **Warning:** Toll pricing should be checked against the official operator before departure, because motorway tariffs can change and preauthorisation on some rental cards may temporarily hold extra funds even when the final toll spend is low.
 
-**Fuel and distance benchmark:** Athens Airport to Nafplio is about 169 km, and at 7.5 L/100 km with Greek Euro 95 at the 16 November 2026 national average of €1.969 per litre, the fuel spend is about €25 for the one-way drive. That makes the total road cost roughly €30 to €33 before the rental-day charge, according to the 16 November 2026 fuel bulletin and the published motorway tariff tables.
+**Fuel and distance benchmark:** Athens Airport to Nafplio is about 169 km, and at 7.5 L/100 km with Greek Euro 95 at the national average of €1.946 per litre on 19 November 2026 (fuelprices.gr bulletin of 20 November 2026), the fuel spend is about €25 for the one-way drive. Adding the €2.55 Attiki Odos toll, that makes the total road cost roughly €32 to €35 before the rental-day charge, according to the fuel bulletin and the published motorway tariff tables.
 
 **Traffic and safety note:** The final motorway exit toward Nafplio can carry a higher accident risk near the Nemea approach, so drivers should reduce speed well before the ramp and avoid last-second lane changes.
 
@@ -284,10 +285,10 @@ Several rental brands operate in Nafplio, and naming them explicitly helps when 
 ## FAQs
 
 ### Is it better to rent at Athens Airport or in Nafplio?
-Renting at Athens Airport is better when you need immediate motorway access, while Nafplio pickup is better when you want to reduce tolls, fuel spend, and airport surcharges. Athens to Nafplio tolls are €4.60 via the Korinthos interchange exit or €7.55 via Moreas A7 and Spathovouni, and the KTEL Argolidas bus to Syngrou 8 adds a practical low-cost alternative. If your arrival is late at night or you are connecting to another ferry or island route, the airport pickup is usually the safer choice.
+Renting at Athens Airport is better when you need immediate motorway access, while Nafplio pickup is better when you want to reduce tolls, fuel spend, and airport surcharges. Athens to Nafplio tolls are €4.60 via the Korinthos interchange exit or €7.55 via Moreas A7 and Spathovouni (Olympia Odos and Moreas), plus €2.55 on Attiki Odos if you start at the airport, and the KTEL Argolidas bus to Syngrou 8 adds a practical low-cost alternative. If your arrival is late at night or you are connecting to another ferry or island route, the airport pickup is usually the safer choice.
 
 ### How much are the Athens to Nafplio tolls?
-The standard car toll range is €4.60 to €7.55 one way, depending on whether you exit at the national-road route or continue on Moreas A7. The breakdown is Elefsina €2.50, Isthmos €2.10, and Spathovouni €2.95, based on the motorway tariff schedule used in this guide. If toll operators revise pricing, the exact amount can change before your travel date.
+The standard car toll range on Olympia Odos and Moreas is €4.60 to €7.55 one way, depending on whether you exit at the national-road route or continue on Moreas A7, plus a flat €2.55 on Attiki Odos when you start from the airport. The breakdown is Attiki Odos €2.55, Elefsina €2.50, Isthmos €2.10, and Spathovouni €2.95, based on the motorway tariff schedule used in this guide. If toll operators revise pricing, the exact amount can change before your travel date.
 
 ### How long does the KTEL bus from Athens to Nafplio take?
 The KTEL Argolidas bus from Athens to Nafplio usually takes about 2 hours and 10 minutes. The service runs from Kifissou Intercity Bus Terminal to Syngrou 8, with fares commonly listed between €11 and €19 and departures roughly every two hours. If you are arriving during a holiday reduction schedule, headways can lengthen and seats can sell out on busy Fridays or Saturdays.
