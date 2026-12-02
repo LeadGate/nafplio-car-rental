@@ -148,7 +148,7 @@ const DayTrips = () => {
               ["Athens (ATH airport)", "169 km", "2h 05m", "Return or pickup route"],
             ]}
           />
-          <InfoBox><p>💡 <strong>Tip:</strong> If you want to avoid rush-hour fuel stops, fill up in Argos before visiting Mycenae and Tiryns. A late-April 2026 snapshot showed Argos at €1.986–€2.018/L and nearby Nea Epidavros at €2.149/L, so the same tank can cost measurably less in town.</p></InfoBox>
+          <InfoBox><p>💡 <strong>Tip:</strong> If you want to avoid rush-hour fuel stops, fill up in Argos before visiting Mycenae and Tiryns. A late-April 2026 snapshot showed Argos at €1.986–€2.018/L and nearby Nea Epidavros at €2.149/L; by 20 November 2026 the official Argolida average had eased to €1.965/L for unleaded 95 and €2.020/L for diesel (Ministry of Development fuel bulletin), so the same tank can cost measurably less in town.</p></InfoBox>
       </Section>
 
       <Section
@@ -158,7 +158,7 @@ const DayTrips = () => {
       >
           <p className="text-gray-700 mb-4 leading-relaxed">The Athens Epidaurus Festival adds evening traffic pressure, so a KTEL Argolidas shuttle is often easier than self-driving on performance nights. KTEL Argolidas operates from the Nafplio station on Syngrou 6–8, and the festival shuttle pattern is useful when the ancient theatre fills the 2026 summer schedule.</p>
           <CompanyCard><p><strong>Shuttle bus:</strong> KTEL Argolidas runs the service from Nafplio, with a typical 19:30 departure on performance nights and a return from the Epidaurus car park about 20 minutes after the final curtain call. The published fare used in the guide is €9 round trip, which is often cheaper than parking stress plus a longer night drive back to Nafplio.</p></CompanyCard>
-          <CompanyCard><p><strong>Timing:</strong> The 2026 opening date is Saturday 20 June 2026, and example performance nights include 3, 17, 24, and 31 July plus 7 August. If you are comparing day-trip alternatives, the Open Top Bus Hellas M.E.P.E. route and local KTEL schedules can also help when you want to move between Nafplio, Argos, and Epidaurus without using the rental car.</p></CompanyCard>
+          <CompanyCard><p><strong>Timing:</strong> The 2026 opening date is Saturday 20 June 2026, and example performance nights in 2026 included 3, 17 and 24 July plus 7 August; the 31 July Trojan Women at the Ancient Theatre was cancelled on the day and tickets moved to 1 August. If you are comparing day-trip alternatives, the Open Top Bus Hellas M.E.P.E. route and local KTEL schedules can also help when you want to move between Nafplio, Argos, and Epidaurus without using the rental car.</p></CompanyCard>
           <InfoBox><p>💡 <strong>Tip:</strong> For a festival evening, use the shuttle and leave the rental car parked near Nafplio rather than trying to chain it into a late dinner and post-show drive. The return congestion between 22:30 and 23:30 is a real time sink, and the bus keeps the evening simple.</p></InfoBox>
       </Section>
 
