@@ -69,7 +69,7 @@ const FAQ = () => {
         "name": "Where do I pick up the rental — at Athens airport or in Nafplio?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Both Athens and Nafplio pickups work, but Nafplio town pickup is usually better if you want to skip the drive through Elefsina, Isthmos, and the Olympia Odos or Moreas A7 toll network. The KTEL Argolidas bus serves the corridor to Nafplio, and the town-stop area around Syngrou 8 is a common meeting point for local offices such as Staikos Rent a Car on routes toward the Argolic Gulf. For a step-by-step road option, see our [Athens airport to Nafplio drive guide](/athens-airport-to-nafplio)."
+          "text": "Both Athens and Nafplio pickups work, but Nafplio town pickup is usually better if you want to skip the drive through Elefsina, Isthmos, and the Olympia Odos or Moreas A7 toll network. The KTEL Argolidas bus serves the corridor to Nafplio, and the town-stop area around Syngrou 8 is a common meeting point for local offices such as Staikos Rent a Car on routes toward the Argolic Gulf. For a step-by-step road option, see our Athens airport to Nafplio drive guide."
         }
       },
       {
@@ -141,7 +141,7 @@ const FAQ = () => {
         "name": "What if I only want the shortest possible answer before booking?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Choose a local Nafplio agency, confirm your license and age in writing, ask for the deposit hold and excess/deductible amount, and check whether the quote includes CDW, SCDW, FDW, WUG, or zero excess. If your route includes Athens, compare the Elefsina, Isthmos, Spathovouni, and Korinthos interchange tolls against the Nafplio pickup cost before deciding. If you want a full planning path, start with our [Nafplio rental comparison overview](/) and then review the [Old Town parking guide](/nafplio-old-town-parking)."
+          "text": "Choose a local Nafplio agency, confirm your license and age in writing, ask for the deposit hold and excess/deductible amount, and check whether the quote includes CDW, SCDW, FDW, WUG, or zero excess. If your route includes Athens, compare the Elefsina, Isthmos, Spathovouni, and Korinthos interchange tolls against the Nafplio pickup cost before deciding. If you want a full planning path, start with our Nafplio rental comparison overview and then review the Old Town parking guide."
         }
       }
     ]
