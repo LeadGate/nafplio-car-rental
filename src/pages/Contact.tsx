@@ -74,7 +74,7 @@ const ContactPage = () => {
         icon={<Car className="w-6 h-6" />}
         title="Editorial Contact"
       >
-          <p className="text-gray-700 mb-4 leading-relaxed">Nafplio Car Rental Editors uses `info@nafplio-car-rental.com` for press, listing, and data-correction requests, and the editorial inbox is the correct channel for citation updates or agency profile changes. Use one of these subject lines: “data correction”, “press”, “agency listing”, or “general”; the team typically closes straightforward requests in 2–3 business days, but booking changes must stay with the rental agency on your voucher.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">Nafplio Car Rental Editors uses info@nafplio-car-rental.com for press, listing, and data-correction requests, and the editorial inbox is the correct channel for citation updates or agency profile changes. Use one of these subject lines: “data correction”, “press”, “agency listing”, or “general”; the team typically closes straightforward requests in 2–3 business days, but booking changes must stay with the rental agency on your voucher.</p>
       </Section>
 
       <Section
@@ -110,7 +110,7 @@ const ContactPage = () => {
         title="For Site-Wide Issues"
         alt
       >
-          <p className="text-gray-700 mb-4 leading-relaxed">If you spot a broken link, price mismatch, or outdated fact on nafplio-car-rental.com, send the URL and the correction to `info@nafplio-car-rental.com` with “data correction” in the subject line. The editorial team aims to verify most reports within seven days, and the team may cross-check details against ELSTAT, the Hellenic Ministry of Culture at odysseus.culture.gr, the Bank of Greece, Δήμος Ναυπλιέων, or Tmima Trochaias Tourismou Nafpliou when the issue affects legal or routing guidance.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">If you spot a broken link, price mismatch, or outdated fact on nafplio-car-rental.com, send the URL and the correction to info@nafplio-car-rental.com with “data correction” in the subject line. The editorial team aims to verify most reports within seven days, and the team may cross-check details against ELSTAT, the Hellenic Ministry of Culture at odysseus.culture.gr, the Bank of Greece, Δήμος Ναυπλιέων, or Tmima Trochaias Tourismou Nafpliou when the issue affects legal or routing guidance.</p>
           <InfoBox><p>💡 <strong>Tip:</strong> When you report a local detail, include the exact place name such as Palamidi Fortress, Bourtzi, Akronafplia, Karathona Beach, Asklipiou Avenue, Akti Miaouli, Bouboulinas, or Syngrou 8 so the editors can verify the location quickly and avoid confusion with nearby Argolic Gulf or Peloponnese references.</p></InfoBox>
       </Section>
 
