@@ -108,10 +108,10 @@ Greece’s current road code is Law 5209/2025, which replaced the older K.O.K. f
 
 | Offense | Article | Fine | Additional penalty |
 | --- | ---: | ---: | --- |
-| Mobile phone use while driving | Article 17 | €350 | 30-day license suspension and plate seizure |
+| Mobile phone use while driving | Article 17 | €350 | 30-day license suspension |
 | Drink-driving 0.50–0.80 g/L BAC | Article 46 | €350 | 30-day license suspension |
-| No seatbelt | Article 16 | €350 | 30-day license and plate suspension |
-| Speeding 30–50 km/h over limit | Article 24 | €350 | 30-day license and plate suspension |
+| No seatbelt | Article 16 | €350 | 30-day license suspension |
+| Speeding 30–50 km/h over limit | Article 24 | €350 | 30-day license suspension |
 
 > ⚠️ **Warning:** A BAC above 0.50 g/L can void CDW, SCDW, FDW, and any zero excess or full coverage add-on, so the renter can become personally liable for damage even when the rental contract looked comprehensive. The Hellenic Police enforce the road code, and foreign drivers can face penalties in Greece even when the car belongs to a local Nafplio agency.
 
@@ -326,7 +326,7 @@ The most relevant enforcement data for the Peloponnese comes from the Hellenic P
 | --- | --- | --- |
 | Up to 20 km/h over | €150 | None |
 | 20–30 km/h over | €150 | 20-day license suspension |
-| 30–50 km/h over | €350 | 30-day suspension and 30-day plate seizure |
+| 30–50 km/h over | €350 | 30-day license suspension |
 | More than 50 km/h over | €700 | 60-day on-the-spot license withdrawal |
 | Over 200 km/h or street racing | €2,000 | 1-year suspension |
 
@@ -340,11 +340,11 @@ Law 5209/2025 Article 17 treats phone use, seatbelt neglect, and child restraint
 
 | Offense | Fine | License or plate sanction |
 | --- | --- | --- |
-| Mobile phone in hand | €350 | 30-day license suspension and 30-day plate seizure |
+| Mobile phone in hand | €350 | 30-day license suspension |
 | Repeat phone offense within 5 years | €1,000 | 180-day suspension |
 | Phone offence with an accident, 3rd time in 5 years | €4,000 | 8-year suspension |
-| No seatbelt | €350 | 30-day license and plate suspension |
-| Child restraint failure | €350 | 30-day license suspension and 30-day plate seizure |
+| No seatbelt | €350 | 30-day license suspension |
+| Child restraint failure | €350 | 30-day license suspension |
 
 The legal obligation is clear under Article 17 for mobile phone use and the related child-seat provisions in Law 5209/2025, and the practical risk is higher because rental agencies can charge both the fine and a processing fee after a plate or license notice is sent to the owner. Under Greek police enforcement practice, a driver can also face point accumulation under the national points system, so repeated violations matter even when the rental itself is otherwise intact.
 
@@ -368,11 +368,11 @@ For local trip planning, a wine day in Nemea is easier if you book a KTEL Argoli
 
 ## Stops, Red Lights, Roundabouts and Right of Way
 
-Stop-sign violations and red-light violations are serious offenses under the current traffic code, and the main issue for Nafplio visitors is that the fines apply quickly when a police stop or camera records the plate. In practical terms, a STOP violation is €350 plus a 30-day licence and registration withdrawal (€700 and 60 days if it causes a crash), and a red-light violation is €700 plus a 60-day on-the-spot withdrawal.
+Stop-sign violations and red-light violations are serious offenses under the current traffic code, and the main issue for Nafplio visitors is that the fines apply quickly when a police stop or camera records the plate. In practical terms, a STOP violation is €350 plus a 30-day licence withdrawal (€700 and 60 days if it causes a crash), and a red-light violation is €700 plus a 60-day on-the-spot withdrawal.
 
 | Offense | Fine | Suspension |
 | --- | --- | --- |
-| STOP sign violation | €350 | 30 days (licence and registration) |
+| STOP sign violation | €350 | 30 days (licence) |
 | Red light violation | €700 | 60 days |
 
 On right of way, the usual European rule applies at unsigned intersections: the vehicle from the right has priority, while roundabouts generally favor traffic already circulating unless markings say otherwise. That matters near the Korinthos interchange, the Isthmos approach roads, and local junctions heading toward Mycenae, Tiryns, and the Argolic Gulf coast.
