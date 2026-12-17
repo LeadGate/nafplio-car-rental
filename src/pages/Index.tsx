@@ -64,8 +64,8 @@ const Index = () => {
       <HeroSection
         title="Nafplio Car Rental — Compare Local Prices, Skip Athens Traffic"
         subtitle={<><p className="text-white drop-shadow-md">Nafplio, the First Capital of Greece, sits in Argolis in the Peloponnese, 169 km from Athens International Airport (ATH). ELSTAT recorded 297,320 arrivals in 2024, and the town’s road access makes car hire the most flexible option for Mycenae, Epidaurus, Tolo, and Porto Heli.</p></>}
-        image="/1.webp"
-        imageAlt="Car rental in Nafplio"
+        image="/hero-bourtzi.webp"
+        imageAlt="Bourtzi fortress in the Argolic Gulf seen from the Nafplio waterfront"
         ctaText="Compare Car Rental Deals"
         ctaHref="#compare-cars"
       />
