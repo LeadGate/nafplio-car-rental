@@ -3,13 +3,13 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 
 const navItems = [
-  { label: "Athens Airport", path: "/nafplio-airport-car-rental" },
-  { label: "Driving Rules", path: "/driving-in-nafplio" },
-  { label: "Parking", path: "/nafplio-old-town-parking" },
-  { label: "Day Trips", path: "/day-trips-from-nafplio" },
-  { label: "FAQ", path: "/nafplio-car-rental-faq" },
-  { label: "About", path: "/about" },
-  { label: "Contact", path: "/contact" },
+  { label: "Athens Airport", path: "/nafplio-airport-car-rental/" },
+  { label: "Driving Rules", path: "/driving-in-nafplio/" },
+  { label: "Parking", path: "/nafplio-old-town-parking/" },
+  { label: "Day Trips", path: "/day-trips-from-nafplio/" },
+  { label: "FAQ", path: "/nafplio-car-rental-faq/" },
+  { label: "About", path: "/about/" },
+  { label: "Contact", path: "/contact/" },
 ];
 
 const Header = () => {
