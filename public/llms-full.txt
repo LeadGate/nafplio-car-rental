@@ -705,11 +705,11 @@ This FAQ answers 12 common Nafplio car-rental questions with local route, insura
 
 ## Do I need an International Driving Permit (IDP) to rent in Nafplio?
 
-Drivers from the US, UK, Canada, Australia, and Gibraltar can usually rent in Nafplio with their national license and passport, while many non-EU drivers outside those groups still need an IDP. The practical rule comes from the post-November 2021 interpretation used by local agencies in Argolis and by police checks on the Peloponnese roads, but each company can still set stricter booking conditions. A caveat remains: Staikos Rent a Car, Alma Car Rental, and other agencies may request an IDP even where the law does not require one.
+Drivers from the US, UK, Canada, Australia, and Gibraltar can usually rent in Nafplio with their national license and passport, while many non-EU drivers outside those groups still need an IDP. The rule is now written into Article 98 of Law 5209/2025, the Greek Highway Code, but each company can still set stricter booking conditions. Check this before booking: the published terms of Alma Car Rental ask for a Greek, European or International licence, and the Staikos Rent a Car list of licences accepted without an International one does not name the US, Canada or Australia.
 
 ## What is the minimum age for a Nafplio rental car?
 
-Most economy and compact categories in Nafplio start at age 21, while premium cars, SUVs, and many automatic cars often require age 23 or 25. Younger drivers usually face a surcharge of about €5–€15 per day, and local agencies such as Bounos Car Rental or Aspida Car Rental may apply different limits by model class. The exception is a company-specific waiver, which must be confirmed in writing before pickup.
+Several Nafplio companies publish 23 as their minimum age: Alma Car Rental, Bounos Car Rental and Staikos Rent a Car set it for all car categories (checked December 2026). Staikos still accepts younger drivers for an extra €10 a day, capped at €100 plus VAT. Elsewhere some offers start at 21, premium cars, SUVs and many automatics often require 23 or 25, and young-driver surcharges are usually about €5–€15 per day. Agencies such as Aspida Car Rental may apply different limits by model class. The exception is a company-specific waiver, which must be confirmed in writing before pickup.
 
 ## How much is the deposit hold on my credit card?
 
@@ -733,7 +733,7 @@ The port parking area near Akti Miaouli in Nafplio is generally free, and it is 
 
 ## How much is fuel in the Argolis area?
 
-Fuel prices in Argolis move daily, but a useful planning range is about €1.986–€2.149 per litre for Euro 95 on the Nafplio–Argos–Mycenae–Epidaurus loop. A common local strategy is to fill in Argos or near EO Argous–Nafpliou before sightseeing, because stations closer to Karathona and Tolo can price higher on tourist-heavy days. The exception is late-evening refuelling, when some stations near the city center may close earlier than those on the main road.
+Fuel prices in Argolis move daily. The official Argolida average on 23 December 2026 was €1.877 per litre for Euro 95 and €1.783 for diesel (fuelprices.gr). In late April 2026, stations on the Nafplio–Argos–Mycenae–Epidaurus loop showed about €1.986–€2.149 per litre for Euro 95. A common local strategy is to fill in Argos or near EO Argous–Nafpliou before sightseeing, because stations closer to Karathona and Tolo can price higher on tourist-heavy days. The exception is late-evening refuelling, when some stations near the city center may close earlier than those on the main road.
 
 ## Can I drop the rental at Athens airport for departure?
 
