@@ -438,7 +438,7 @@ URL: https://nafplio-car-rental.com/nafplio-old-town-parking
 
 # Where to Park in Nafplio Without Losing Your Plates
 
-Parking a rental car in Nafplio is easiest when you treat the Old Town as a restricted vehicle zone and use the free port lot on Akti Miaouli for most visits. The Nafplio Traffic Police and Tmima Trochaias Tourismou Nafpliou enforce resident-only access in the historic core, and a plate-removal case can turn a same-day rental into a multi-day cost because rental contracts usually continue during immobilisation. For a route overview, see the [step-by-step Athens airport drive guide](/athens-airport-to-nafplio), which helps drivers choose between Olympia Odos, the Moreas A7, and the Korinthos interchange.
+Parking a rental car in Nafplio is easiest when you treat the Old Town as a restricted vehicle zone and use the free port lot on Akti Miaouli for most visits. The Nafplio Traffic Police and Tmima Trochaias Tourismou Nafpliou enforce resident-only access in the historic core, and parking in a reserved bay costs €60, while a pavement or square costs €150 plus a 20-day licence suspension. For a route overview, see the [step-by-step Athens airport drive guide](/athens-airport-to-nafplio), which helps drivers choose between Olympia Odos, the Moreas A7, and the Korinthos interchange.
 
 ## Free parking in Nafplio’s port area
 
@@ -459,21 +459,30 @@ The Akti Miaouli area is the most practical option for tourists staying in Nafpl
 
 Nafplio Old Town uses a controlled parking regime, and residents with permits are the only drivers allowed to use the inner-zone spaces on a regular basis. White curb lines do not create visitor rights inside the protected core, and there are no public meters that turn the area into a blue-zone system.
 
-The local enforcement chain matters because the Tmima Trochaias Tourismou Nafpliou and Hellenic Police can issue fines and remove plates under the current K.O.K. framework. For article references, phone-driving offences are now tied to Article 17, while alcohol-related offences are tied to Article 46; the older article numbers from Law 2696/1999 are obsolete — the full updated schedule sits in our [2026 Greek traffic-code summary](/nafplio-driving-rules-2026).
+Nafplio has no parking fine scale of its own: the Tmima Trochaias Tourismou Nafpliou and Hellenic Police apply the national Highway Code (K.O.K., Law 5209/2025). Since Law 5370/2026 was published on 22 December 2026, parking against a no-parking sign or in a bay reserved for other vehicles costs €60 and no longer carries a licence suspension. For article references, phone-driving offences are now tied to Article 17, while alcohol-related offences are tied to Article 46; the older article numbers from Law 2696/1999 are obsolete — the full updated schedule sits in our [2026 Greek traffic-code summary](/nafplio-driving-rules-2026).
 
-> ⚠️ **Warning:** Do not park inside resident-only spaces in Nafplio Old Town if your rental car uses foreign plates or a temporary contract. Plate removal can trigger a forced rental extension, and a rental company may continue charging until the car is physically released.
+> ⚠️ **Warning:** Do not park inside resident-only spaces in Nafplio Old Town, because a rental car has no resident permit. Police can issue a second fine after three hours and tow the car after three more, and the towing and storage costs are paid before the car is released.
 
 If you need a legal alternative, use the port lot, the Palamidi lot, or another public area outside the restricted core. For local context on access rules, the Δήμος Ναυπλιέων publishes municipal notices, and the Hellenic Police handles roadside enforcement.
 
 ## Plate removal risk and rental-car consequences
 
-Plate removal in Nafplio is a documented enforcement measure, not a theoretical risk, and it is the main reason parking mistakes become expensive for visitors. In October 2024, Argolikeseidiseis.gr reported a sweep in which officers removed dozens of plates and issued tickets in the central streets.
+Police in Nafplio do remove plates: in October 2024, Argolikeseidiseis.gr reported a sweep in which officers removed dozens of plates and issued tickets in the central streets. That sweep took place under the old code. Under the Highway Code in force since 13 September 2025, plates stay on the car for an ordinary parking offence, and the place where you park decides the penalty.
 
-A rental driver can face a longer bill because the car cannot legally move until the plates are released, and many agencies keep the contract running during that period. For insurance and liability planning, check whether your broker quote includes CDW, SCDW, FDW, WUG, or zero excess, and whether the rental desk requires a preauthorisation that is higher than the quoted daily rate.
+| Where you park | Fine | Driving licence | Number plates |
+| :--- | :--- | :--- | :--- |
+| No-parking sign or reserved bay | €60 | No suspension | Stay on the car |
+| Within 12 m of a bus stop | €30 | No suspension | Stay on the car |
+| Pavement or square | €150 | 20-day suspension | Taken only if police cannot collect the licence on the spot |
+| Disabled bay or ramp | €150 | 60-day suspension | Taken for 70 days |
+
+Source: Law 5209/2025, Articles 7, 38, 106 and 108, as amended by Law 5370/2026 (Government Gazette A 220/22.12.2026), checked in January 2027.
+
+When plates are taken from a rental car for a parking offence, Article 38 returns them on presentation of the rental agreement, not after a fixed waiting period. The 70-day removal for a disabled bay or ramp is a separate measure, so do not count on an early return there. The car cannot legally move until the plates are back, and an agency may keep the contract running during that time. For insurance and liability planning, check whether your broker quote includes CDW, SCDW, FDW, WUG, or zero excess, and whether the rental desk requires a preauthorisation that is higher than the quoted daily rate.
 
 > ⚠️ **Warning:** Insurance wording matters because “full coverage” is not the same as zero excess, and a franchise or excess/deductible can still apply if the contract excludes tyres, glass, or underbody damage. Under Bank of Greece Act 195/3 and the statutory third-party liability rules, the legal minimum remains separate from optional damage waivers.
 
-If plates are removed, contact your rental agency immediately and then the local tourist traffic office, because release often depends on paying the fine and waiting for the statutory holding period. If your trip also includes the Argolis coastline, plan a backup day with parking at Mycenae, Epidaurus, or Tiryns instead of re-entering Old Town.
+If plates are removed, contact your rental agency immediately and then the local tourist traffic office, because the release needs the rental agreement or your driving licence. If your trip also includes the Argolis coastline, plan a backup day with parking at Mycenae, Epidaurus, or Tiryns instead of re-entering Old Town.
 
 ## Parking near Palamidi, Arvanitia, and Karathona
 
@@ -729,7 +738,7 @@ Both Athens and Nafplio pickups work, but Nafplio town pickup is usually better 
 
 The port parking area near Akti Miaouli in Nafplio is generally free, and it is the most convenient public parking option for the waterfront and Bourtzi access. The main caveat is security: local incidents have been reported near the DEH offices at the lot edge, so avoid leaving bags visible and prefer the busier sections closest to the harbor traffic. For walking access to the Old Town, the port lot is also practical for routes toward Bouboulinas and Akronafplia.
 
-> ⚠️ **Warning:** Do not park inside the Old Town resident-only streets, because the Nafplio traffic police can remove your plates under local enforcement rules and you may face a delay before retrieval.
+> ⚠️ **Warning:** Do not park inside the Old Town resident-only streets, because a reserved bay costs €60, and a pavement or square costs €150 plus a 20-day licence suspension.
 
 ## How much is fuel in the Argolis area?
 
